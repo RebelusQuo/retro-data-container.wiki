@@ -14,7 +14,7 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 | Palette data offset | 4 | Offset from file start to palette data |
 | Palette data length | 2 | Length of the palette data |
 | Sprite type | 2 |
-| Reserved | 6 |
+| Reserved | 6 | Zero fill |
 | Display text | ~ | UTF-16, null terminated |
 | Author | ~ | UTF-16, null terminated |
 | Author rom display | ~ | Ascii, null terminated |
