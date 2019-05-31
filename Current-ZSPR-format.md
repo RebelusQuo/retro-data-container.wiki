@@ -26,7 +26,7 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 | - | - |
 | Pixel length | $7000 |
 | Palette length | $7C |
-| Sprite type | 2 | $0001 |
+| Sprite type | $0001 |
 
 | Payload field | Bytes | Data/Comment |
 | - | - | - |
@@ -44,7 +44,7 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 | Pixel length | $7F |
 | Palette offset | 0 |
 | Palette length | 0 |
-| Sprite type | 2 | $0002 |
+| Sprite type | $0002 |
 
 | Payload field | Bytes | Data/Comment |
 | - | - | - |
@@ -57,7 +57,7 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 | Pixel length | $5F |
 | Palette offset | 0 |
 | Palette length | 0 |
-| Sprite type | 2 | $0003 |
+| Sprite type | $0003 |
 
 | Payload field | Bytes | Data/Comment |
 | - | - | - |
