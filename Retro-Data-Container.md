@@ -21,10 +21,12 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 
 ### Json content
 
+``` json
 {
     "title": "mandated title of the resource",
     "author": "mandated full author name"
 }
+```
 
 ## Z3 Player Sprite
 
