@@ -1,5 +1,3 @@
-# Current ZSPR format
-
 Integer fields are aligned by little-endian. "~" denotes a variable number of bytes.
 
 ## Header
