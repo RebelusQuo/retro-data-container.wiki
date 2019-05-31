@@ -79,9 +79,9 @@ This version takes from the reserved field to store an offset to a list of exten
 | Sprite type | 2 | $0000 - extension list, other values for version 1 payloads
 | Extension list offset | 4 | Zero fill, or offset from file start to extension block
 | Reserved | 2 | Zero fill |
-| Sprite Name | ~ |
-| Author Name | ~ |
-| Author Name rom display | ~ |
+| Display text | ~ |
+| Author | ~ |
+| Author rom display | ~ |
 | **Payload** / **Extension list** | ~ |
 
 ## Extension list
