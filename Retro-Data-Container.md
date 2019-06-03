@@ -11,7 +11,7 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 | - Type | 4 | Block type identifier |
 | - Offset | 4 | Offset from file start to block * |
 
-* Most blocks will have a fixed known byte length so it will not be included in the block list.
+\* Most blocks will have a fixed known byte length so it will not be included in the block list.
 
 ## Meta data
 
