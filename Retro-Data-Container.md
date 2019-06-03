@@ -6,7 +6,7 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 | - | - | - |
 | Format | 18 | "RETRODATACONTAINER" |
 | Version | 1 | $01 |
-| Author credits text | ~ | UTF-8, null terminated. To be displayed as part of credits during gameplay |
+| Author in-game text | ~ | UTF-8, null terminated. For use such as credits |
 | Block list length | 4 | Number of block list entries |
 | - Type | 4 | Block type identifier |
 | - Offset | 4 | Offset from file start to block * |
