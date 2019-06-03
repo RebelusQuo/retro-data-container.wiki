@@ -8,18 +8,23 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 | Version | 1 | $01 |
 | Author credits text | ~ | UTF-8, null terminated. To be displayed as part of credits during gameplay |
 | Block list length | 4 | Number of block list entries |
-| - Type | 2 | Block type identifier |
-| - Offset | 4 | Offset from file start to block |
-| - Length | 4 | Length of block |
+| - Type | 4 | Block type identifier |
+| - Offset | 4 | Offset from file start to block * |
+
+* Most blocks will have a fixed known byte length so it will not be included in the block list.
 
 ## Meta data
 
 | Block list field | Data |
 | - | - |
 | Type | $0000 |
-| Length | ~ | UTF-8, json encoded string |
 
-### Json content
+| Field | Bytes | Data/Comment |
+| - | - | - |
+| Length | 4 | Byte size of the Json field |
+| Json | ~ | UTF-8, JSON formatted string data | 
+
+### JSON content
 
 ``` json
 {
@@ -33,7 +38,6 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 | Block list field | Data |
 | - | - |
 | Type | $0001 |
-| Length | $7050 |
 
 | Field | Bytes | Data/Comment |
 | - | - | - |
@@ -49,7 +53,6 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 | Header field | Data |
 | - | - |
 | Type | $0002 |
-| Length | $7F |
 
 | Payload field | Bytes | Data/Comment |
 | - | - | - |
@@ -60,7 +63,6 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 | Header field | Data |
 | - | - |
 | Type | $0003 |
-| Length | $5F |
 
 | Payload field | Bytes | Data/Comment |
 | - | - | - |
