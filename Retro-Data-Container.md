@@ -17,7 +17,7 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 
 | Block list field | Data |
 | - | - |
-| Type | $0000 |
+| Type | 0 |
 
 | Field | Bytes | Data/Comment |
 | - | - | - |
@@ -37,7 +37,7 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 
 | Block list field | Data |
 | - | - |
-| Type | $0001 |
+| Type | 1 |
 
 | Field | Bytes | Data/Comment |
 | - | - | - |
@@ -52,7 +52,7 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 
 | Header field | Data |
 | - | - |
-| Type | $0002 |
+| Type | 2 |
 
 | Payload field | Bytes | Data/Comment |
 | - | - | - |
@@ -62,7 +62,7 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 
 | Header field | Data |
 | - | - |
-| Type | $0003 |
+| Type | 3 |
 
 | Payload field | Bytes | Data/Comment |
 | - | - | - |
