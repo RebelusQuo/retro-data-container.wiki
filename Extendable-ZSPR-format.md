@@ -16,7 +16,7 @@ This version takes from the reserved field to store an offset to a list of exten
 | Reserved | 2 | Zero fill |
 | Display text | ~ |
 | Author | ~ |
-| Author rom display | ~ |
+| Author in-game text | ~ |
 | **Payload** / **Extension list** | ~ |
 
 ## Extension list
