@@ -15,7 +15,7 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 | Reserved | 6 | Zero fill |
 | Display text | ~ | UTF-16, null terminated |
 | Author | ~ | UTF-16, null terminated |
-| Author rom display | ~ | Ascii, null terminated |
+| Author in-game text | ~ | Ascii, null terminated. For use such as credits |
 | **Payload** | ~ | Depends on Sprite type, see below |
 
 ## Player Sprite
