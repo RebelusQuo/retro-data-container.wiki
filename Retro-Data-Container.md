@@ -67,3 +67,70 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 | Payload field | Bytes | Data/Comment |
 | - | - | - |
 | Pixel Data | 95 ($5F) |
+
+## SM Player Sprite
+
+| Header field | Data |
+| - | - |
+| Type | *TBD* |
+
+| Payload field | Bytes | Data/Comment |
+| - | - | - |
+| **Main sprite data** |
+| DMA bank 1 | $7D80 |
+| DMA bank 2 | $7E00 |
+| DMA bank 3 | $7D80 |
+| DMA bank 4 | $7F00 |
+| DMA bank 5 | $7EC0 |
+| DMA bank 6 | $7E80 |
+| DMA bank 7 | $7F80 |
+| DMA bank 8 | $8000 |
+| DMA bank 9 | $8000 |
+| DMA bank 10 | $7F00 |
+| DMA bank 11 | $7F00 |
+| DMA bank 12 | $7F00 |
+| DMA bank 13 | $7D40 |
+| DMA bank 14 | $7D80 |
+| DMA bank 15 | $C00 |
+| **Death sprite poses** |
+| Death left | $4000 |
+| Death right | $4000 |
+| Gun port data | $3C0 |
+| **File select** |
+| Sprites | $600 |
+| Missile | $20 |
+| Missile head | $20 |
+| **Palettes** |
+| Power Loader | 30 x9 = 270 |
+| Varia Loader | 30 x9 = 270 |
+| Gravity Loader | 30 x9 = 270 |
+| Power Heat | 30 x16 = 420 |
+| Varia Heat | 30 x16 = 420 |
+| Gravity Heat | 30 x16 = 420 |
+| Power Standard | 30 |
+| Varia Standard | 30 |
+| Gravity Standard | 30 |
+| Power Charge | 30 x8 = 240 |
+| Varia Charge | 30 x8 = 240 |
+| Gravity Charge | 30 x8 = 240 |
+| Power Speed boost | 30 x4 = 120 |
+| Varia Speed boost | 30 x4 = 120 |
+| Gravity Speed boost | 30 x4 = 120 |
+| Power Speed squat | 30 x4 = 120 |
+| Varia Speed squat | 30 x4 = 120 |
+| Gravity Speed squat | 30 x4 = 120 |
+| Power Shinespark | 30 x4 = 120 |
+| Varia Shinespark | 30 x4 = 120 |
+| Gravity Shinespark | 30 x4 = 120 |
+| Crystal flash | 30 x6 = 180 |
+| Death | 30 x9 = 270 |
+| Sepia | 30 |
+| Sepia hurt | 30 |
+| Hyper beam | 30 x10 = 300 |
+| Xray | 6 |
+| Door Visor | 2 |
+| Ship Intro | 30 |
+| Ship Outro | 30 x16 = 420 |
+| Ship Standard | 28 |
+| Ship Glow | 2 x14 = 28 |
+| File select | 30 |
