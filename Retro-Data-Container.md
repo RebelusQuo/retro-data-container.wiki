@@ -76,66 +76,66 @@ Also includes file select sprites and ship palette
 | - | - |
 | Type | *TBD* |
 
-| Payload field | Bytes | SMZ3 offset | Data/Comment |
-| - | - | - |
+| Payload field | Bytes | SMZ3 addr | index offsets | Data/Comment |
+| - | - | - | - | - |
 | **Main sprite data** |
-| DMA bank 1 | $7D80 |
-| DMA bank 2 | $7E00 |
-| DMA bank 3 | $7D80 |
-| DMA bank 4 | $7F00 |
-| DMA bank 5 | $7EC0 |
-| DMA bank 6 | $7E80 |
-| DMA bank 7 | $7F80 |
-| DMA bank 8 | $8000 |
-| DMA bank 9 | $8000 |
-| DMA bank 10 | $7F00 |
-| DMA bank 11 | $7F00 |
-| DMA bank 12 | $7F00 |
-| DMA bank 13 | $7D40 |
-| DMA bank 14 | $7D80 |
-| DMA bank 15 | $C00 |
+| DMA bank 1 | $7D80 | $440000 |
+| DMA bank 2 | $7E00 | $450000 |
+| DMA bank 3 | $7D80 | $460000 |
+| DMA bank 4 | $7F00 | $470000 |
+| DMA bank 5 | $7EC0 | $480000 |
+| DMA bank 6 | $7E80 | $490000 |
+| DMA bank 7 | $7F80 | $4A0000 |
+| DMA bank 8 | $8000 | $4B0000 |
+| DMA bank 9 | $8000 | $540000 |
+| DMA bank 10 | $7F00 | $550000 |
+| DMA bank 11 | $7F00 | $560000 |
+| DMA bank 12 | $7F00 | $570000 |
+| DMA bank 13 | $7D40 | $580000 |
+| DMA bank 14 | $7D80 | $590000 |
+| DMA bank 15 | $C00 | $5A0000 |
 | **Death sprite poses** |
-| Death left | $4000 |
-| Death right | $4000 |
+| Death left | $4000 | $5B0000|
+| Death right | $4000 | $5B8000 |
 | **Other sprite data** |
-| Gun port data | $3C0 |
-| File select sprites | $600 |
-| File select missile | $20 |
-| File select missile head | $20 |
+| Gun port data | $3C0 | $1A9A00 |
+| File select sprites | $600 | $36DA00 |
+| File select missile | $20 | $36D900 |
+| File select missile head | $20 | $36D980 |
 | **Palettes** |
-| Power Standard | 30 |
-| Varia Standard | 30 |
-| Gravity Standard | 30 |
-| Power Loader | 30 x9 = 270 |
-| Varia Loader | 30 x9 = 270 |
-| Gravity Loader | 30 x9 = 270 |
-| Power Heat | 30 x16 = 420 |
-| Varia Heat | 30 x16 = 420 |
-| Gravity Heat | 30 x16 = 420 |
-| Power Charge | 30 x8 = 240 |
-| Varia Charge | 30 x8 = 240 |
-| Gravity Charge | 30 x8 = 240 |
-| Power Speed boost | 30 x4 = 120 |
-| Varia Speed boost | 30 x4 = 120 |
-| Gravity Speed boost | 30 x4 = 120 |
-| Power Speed squat | 30 x4 = 120 |
-| Varia Speed squat | 30 x4 = 120 |
-| Gravity Speed squat | 30 x4 = 120 |
-| Power Shinespark | 30 x4 = 120 |
-| Varia Shinespark | 30 x4 = 120 |
-| Gravity Shinespark | 30 x4 = 120 |
-| Power Screw attack | 30 x4 = 120 |
-| Varia Screw attack | 30 x4 = 120 |
-| Gravity Screw attack | 30 x4 = 120 |
-| Crystal flash | 30 x6 = 180 |
-| Death | 30 x9 = 270 |
-| Hyper beam | 30 x10 = 300 |
-| Sepia | 30 |
-| Sepia hurt | 30 |
-| Xray | 6 |
-| Door Visor | 2 |
-| File select | 30 |
-| Ship Intro | 30 |
-| Ship Outro | 30 x16 = 420 |
-| Ship Standard | 28 |
-| Ship Glow | 2 x14 = 28 |
+| Power Standard | 30 | $1B9402 |
+| Varia Standard | 30 | $1B9522 |
+| Gravity Standard | 30 | $1B9802 |
+| Power Loader | 30 x9 = 270 | $DDB6D | [$0,$24,$4F,$73,$9E,$C2,$ED,$111,$139] |
+| Varia Loader | 30 x9 = 270 | $DDCD3 | [$0,$24,$4F,$73,$9E,$C2,$ED,$111,$139] |
+| Gravity Loader | 30 x9 = 270 | $DDE39 | [$0,$24,$4F,$73,$9E,$C2,$ED,$111,$139] |
+| Power Heat | 30 x16 = 480 | $DE468 | $22\*i |
+| Varia Heat | 30 x16 = 480 | $DE694 | $22\*i |
+| Gravity Heat | 30 x16 = 480 | $DE8C0 | $22\*i |
+| Power Charge | 30 x8 = 240 | $1B9822 | $20\*i |
+| Varia Charge | 30 x8 = 240 | $1B9922 | $20\*i |
+| Gravity Charge | 30 x8 = 240 | $1B9A22 | $20\*i |
+| Power Speed boost | 30 x4 = 120 | $1B9B22 | $20\*i |
+| Varia Speed boost | 30 x4 = 120 | $1B9D22 | $20\*i |
+| Gravity Speed boost | 30 x4 = 120 | $1B9F22 | $20\*i |
+| Power Speed squat | 30 x4 = 120 | $1B9BA2 | $20\*i |
+| Varia Speed squat | 30 x4 = 120 | $1B9DA2 | $20\*i |
+| Gravity Speed squat | 30 x4 = 120 | $1B9FA2 | $20\*i |
+| Power Shinespark | 30 x4 = 120 | $1B9C22 | $20\*i |
+| Varia Shinespark | 30 x4 = 120 | $1B9E22 | $20\*i |
+| Gravity Shinespark | 30 x4 = 120 | $1BA022 | $20\*i |
+| Power Screw attack | 30 x4 = 120 | $1B9CA2 | $20\*i |
+| Varia Screw attack | 30 x4 = 120 | $1B9EA2 | $20\*i |
+| Gravity Screw attack | 30 x4 = 120 | $1BA0A2 | $20\*i |
+| Crystal flash | 30 x6 = 180 | $1B96C2 | $20\*i |
+| Death | 30 x9 = 270 | $1BA122 | $20\*i |
+| Hyper beam | 30 x10 = 300 | $1BA242 | $20\*i |
+| Sepia | 30 | $CE56B, $1BA3A2 |
+| Sepia hurt | 30 | $1BA382 |
+| Xray | 6 | $1BA3C6 |
+| Door Visor | 2 | $2E52C |
+| File select | 30 | $EE5E2 |
+| Ship Intro | 30 | $CE68B |
+| Ship Outro | 30 x16 = 480 | $DD6C3 | $24\*i |
+| Ship Standard | 28 | 0x22A5A0 |
+| Ship Glow | 2 x14 = 28 | $DCA54 | $6\*i |
