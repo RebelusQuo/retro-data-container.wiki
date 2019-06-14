@@ -70,11 +70,13 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 
 ## SM Player Sprite
 
+Also includes file select sprites and ship palette
+
 | Header field | Data |
 | - | - |
 | Type | *TBD* |
 
-| Payload field | Bytes | Data/Comment |
+| Payload field | Bytes | SMZ3 offset | Data/Comment |
 | - | - | - |
 | **Main sprite data** |
 | DMA bank 1 | $7D80 |
@@ -95,21 +97,21 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 | **Death sprite poses** |
 | Death left | $4000 |
 | Death right | $4000 |
+| **Other sprite data** |
 | Gun port data | $3C0 |
-| **File select** |
-| Sprites | $600 |
-| Missile | $20 |
-| Missile head | $20 |
+| File select sprites | $600 |
+| File select missile | $20 |
+| File select missile head | $20 |
 | **Palettes** |
+| Power Standard | 30 |
+| Varia Standard | 30 |
+| Gravity Standard | 30 |
 | Power Loader | 30 x9 = 270 |
 | Varia Loader | 30 x9 = 270 |
 | Gravity Loader | 30 x9 = 270 |
 | Power Heat | 30 x16 = 420 |
 | Varia Heat | 30 x16 = 420 |
 | Gravity Heat | 30 x16 = 420 |
-| Power Standard | 30 |
-| Varia Standard | 30 |
-| Gravity Standard | 30 |
 | Power Charge | 30 x8 = 240 |
 | Varia Charge | 30 x8 = 240 |
 | Gravity Charge | 30 x8 = 240 |
@@ -122,15 +124,18 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 | Power Shinespark | 30 x4 = 120 |
 | Varia Shinespark | 30 x4 = 120 |
 | Gravity Shinespark | 30 x4 = 120 |
+| Power Screw attack | 30 x4 = 120 |
+| Varia Screw attack | 30 x4 = 120 |
+| Gravity Screw attack | 30 x4 = 120 |
 | Crystal flash | 30 x6 = 180 |
 | Death | 30 x9 = 270 |
+| Hyper beam | 30 x10 = 300 |
 | Sepia | 30 |
 | Sepia hurt | 30 |
-| Hyper beam | 30 x10 = 300 |
 | Xray | 6 |
 | Door Visor | 2 |
+| File select | 30 |
 | Ship Intro | 30 |
 | Ship Outro | 30 x16 = 420 |
 | Ship Standard | 28 |
 | Ship Glow | 2 x14 = 28 |
-| File select | 30 |
