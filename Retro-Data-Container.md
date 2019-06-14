@@ -106,9 +106,9 @@ Also includes file select sprites and ship palette
 | Power Standard | 30 | $1B9402 |
 | Varia Standard | 30 | $1B9522 |
 | Gravity Standard | 30 | $1B9802 |
-| Power Loader | 30 x9 = 270 | $DDB6D | [$0,$24,$4F,$73,$9E,$C2,$ED,$111,$139] |
-| Varia Loader | 30 x9 = 270 | $DDCD3 | [$0,$24,$4F,$73,$9E,$C2,$ED,$111,$139] |
-| Gravity Loader | 30 x9 = 270 | $DDE39 | [$0,$24,$4F,$73,$9E,$C2,$ED,$111,$139] |
+| Power Loader | 30 x9 = 270 | $DDB6D | Loader offsets (1) |
+| Varia Loader | 30 x9 = 270 | $DDCD3 | Loader offsets (1) |
+| Gravity Loader | 30 x9 = 270 | $DDE39 | Loader offsets (1) |
 | Power Heat | 30 x16 = 480 | $DE468 | $22\*i |
 | Varia Heat | 30 x16 = 480 | $DE694 | $22\*i |
 | Gravity Heat | 30 x16 = 480 | $DE8C0 | $22\*i |
@@ -139,3 +139,5 @@ Also includes file select sprites and ship palette
 | Ship Outro | 30 x16 = 480 | $DD6C3 | $24\*i |
 | Ship Standard | 28 | 0x22A5A0 |
 | Ship Glow | 2 x14 = 28 | $DCA54 | $6\*i |
+
+1) Loader offsets: [$0,$24,$4F,$73,$9E,$C2,$ED,$111,$139]
