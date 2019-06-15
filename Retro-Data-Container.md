@@ -98,7 +98,7 @@ Also includes file select sprites and ship palette
 | Death left | $4000 | $5B0000| $3F8000 |
 | Death right | $4000 | $5B4000 | $3FC000 |
 | **Other sprite data** |
-| Gun port data | $3C0 | $1A9A00 | $D9A00 |
+| Gun port data | $3C0 | $1A9A00 | $D1A00 |
 | File select sprites | $600 | $36DA00 | $1B5A00 |
 | File select missile | $20 | $36D900 | $1B5900 |
 | File select missile head | $20 | $36D980 | $1B5980 |
@@ -136,7 +136,7 @@ Also includes file select sprites and ship palette
 | Door Visor | 2 | $2E52C | $1652C |
 | File select | 30 | $EE5E2 | $765E2 |
 | Ship Intro | 30 | $CE68B | $6668B |
-| Ship Outro | 30 x16 = 480 | $DD6C3 | $6D6C2 | $24\*i |
+| Ship Outro | 30 x16 = 480 | $DD6C2 | $6D6C2 | $24\*i |
 | Ship Standard | 28 | 0x22A5A0 | $1125A0 |
 | Ship Glow | 2 x14 = 28 | $DCA54 | $6CA54 | $6\*i |
 
