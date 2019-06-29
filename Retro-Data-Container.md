@@ -74,7 +74,7 @@ Also includes file select sprites and ship palette
 
 | Header field | Data |
 | - | - |
-| Type | *TBD* |
+| Type | 4 |
 
 | Payload field | Bytes | SM addr | SMZ3 addr | offsets |
 | - | - | - | - | - |
@@ -130,7 +130,7 @@ Also includes file select sprites and ship palette
 | Crystal flash | 30 x6 = 180 | $D96C2 | $1B96C2 | $20\*i |
 | Death | 30 x9 = 270 | $DA122 | $1BA122 | $20\*i |
 | Hyper beam | 30 x10 = 300 | $DA242 | $1BA242 | $20\*i |
-| Sepia | 30 | $6656B, $DA3A2 | $CE56B, $1BA3A2 |
+| Sepia | 30 | $DA3A2, $6656B | $1BA3A2, $CE56B |
 | Sepia hurt | 30 | $DA382 | $1BA382 |
 | Xray | 6 | $DA3C6 | $1BA3C6 |
 | Door Visor | 2 | $1652C | $2E52C |
