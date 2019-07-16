@@ -79,24 +79,23 @@ Also includes file select sprites and ship palette
 | Payload field | Bytes | SM addr | SMZ3 addr | offsets |
 | - | - | - | - | - |
 | **Main sprite data** |
-| DMA bank 1 | $7D80 | $E0000 | $440000 |
-| DMA bank 2 | $7E00 | $E8000 | $450000 |
-| DMA bank 3 | $7D80 | $F0000 | $460000 |
-| DMA bank 4 | $7F00 | $F8000 | $470000 |
-| DMA bank 5 | $7EC0 | $3A8000 | $480000 |
-| DMA bank 6 | $7E80 | $3B0000 | $490000 |
-| DMA bank 7 | $7F80 | $3B8000 | $4A0000 |
+| DMA bank 1 | $8000 | $E0000 | $440000 |
+| DMA bank 2 | $8000 | $E8000 | $450000 |
+| DMA bank 3 | $8000 | $F0000 | $460000 |
+| DMA bank 4 | $8000 | $F8000 | $470000 |
+| DMA bank 5 | $8000 | $3A8000 | $480000 |
+| DMA bank 6 | $8000 | $3B0000 | $490000 |
+| DMA bank 7 | $8000 | $3B8000 | $4A0000 |
 | DMA bank 8 | $8000 | $3C0000 | $4B0000 |
 | DMA bank 9 | $8000 | $3C8000 | $540000 |
-| DMA bank 10 | $7F00 | $3D0000 | $550000 |
-| DMA bank 11 | $7F00 | $3D8000 | $560000 |
-| DMA bank 12 | $7F00 | $3E0000 | $570000 |
-| DMA bank 13 | $7D40 | $3E8000 | $580000 |
-| DMA bank 14 | $7D80 | $3F0000 | $590000 |
-| DMA bank 15 | $C00 | $D8200 | $5A0000 |
+| DMA bank 10 | $8000 | $3D0000 | $550000 |
+| DMA bank 11 | $8000 | $3D8000 | $560000 |
+| DMA bank 12 | $8000 | $3E0000 | $570000 |
+| DMA bank 13 | $8000 | $3E8000 | $580000 |
+| DMA bank 14 | $7880 | $3F0000 | $590000 |
 | **Death sprite poses** |
-| Death left | $4000 | $3F8000 | $5B0000|
-| Death right | $4000 | $3FC000 | $5B4000 |
+| Death left | $3F60 | $3F8000 | $5A0000|
+| Death right | $3F60 | $3FC000 | $5A4000 |
 | **Other sprite data** |
 | Gun port data | $3C0 | $D1A00 | $1A9A00 |
 | File select sprites | $600 | $1B5A00 | $36DA00 |
@@ -132,7 +131,7 @@ Also includes file select sprites and ship palette
 | Hyper beam | 30 x10 = 300 | $DA242 | $1BA242 | $20\*i |
 | Sepia | 30 | $DA3A2, $6656B | $1BA3A2, $CE56B |
 | Sepia hurt | 30 | $DA382 | $1BA382 |
-| Xray | 6 | $DA3C6 | $1BA3C6 |
+| Xray | 6 | $DA3C0, $DA3C6 | $1BA3C0, $1BA3C6 |
 | Door Visor | 2 | $1652C | $2E52C |
 | File select | 30 | $765E2 | $EE5E2 |
 | Ship Intro | 30 | $6668B | $CE68B |
