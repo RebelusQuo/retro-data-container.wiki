@@ -33,7 +33,11 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 }
 ```
 
-## Z3 Player Sprite
+## Zelda: A Link to the Past
+
+[[Z3 rom addresses]]
+
+### Player Sprite
 
 | Block list field | Data |
 | - | - |
@@ -48,7 +52,7 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 | Palette data - Bunny | 30 |
 | Palette data - Gloves | 4 |
 
-## Z3 Player Swords
+### Player Swords
 
 | Header field | Data |
 | - | - |
@@ -58,7 +62,7 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 | - | - |
 | Sprite Data | $7F |
 
-## Z3 Player Shields
+### Player Shields
 
 | Header field | Data |
 | - | - |
@@ -68,7 +72,11 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 | - | - |
 | Pixel Data | $5F |
 
-## SM Player Sprite
+## Super Metroid
+
+[[SM rom addresses]]
+
+### Player Sprite
 
 Also includes file select sprites and ship palette
 
