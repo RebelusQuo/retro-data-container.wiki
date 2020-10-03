@@ -35,8 +35,6 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 
 ## Zelda: A Link to the Past
 
-[[Z3 rom addresses]]
-
 ### Player Sprite
 
 | Block list field | Data |
@@ -74,9 +72,9 @@ Integer fields are aligned by little-endian. "~" denotes a variable number of by
 
 ## Super Metroid
 
-[[SM rom addresses]]
-
 ### Player Sprite
+
+[[SNES addressing|Super Metroid player sprite SNES addressing]]
 
 Also includes file select sprites and ship palette
 

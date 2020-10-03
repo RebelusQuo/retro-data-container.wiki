@@ -1,5 +1,3 @@
-## Player Sprite
-
 | Payload field | Bytes | SM addr | SMZ3 addr | offsets |
 | - | - | - | - | - |
 | **Main sprite data** |
